@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "done": true,
+    "description": "keychain"
+  },
+  {
+    "id": 2,
+    "description": "monthly budget",
+    "done": true
+  },
+  {
+    "id": 3,
+    "description": "call",
+    "done": false
+  },
+  {
+    "id": 4,
+    "description": "bills pay",
+    "done": false
+  },
+  {
+    "id": 5,
+    "description": "EMI",
+    "done": true
+  },
+  {
+    "id": 6,
+    "description": "Stocks price check",
+    "done": false
+  },
+  {
+    "id": 7,
+    "description": "tickets book",
+    "done": true
+  }
+]
